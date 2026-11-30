@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
-    "@nuxt/hints": "^1.1.5",
+    "@nuxt/hints": "^1.1.6",
     "@types/node": "^26.3.0",
     "eslint": "^9.39.5",
     "vite-plugin-mkcert": "^2.1.0"
